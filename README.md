@@ -1,91 +1,19 @@
-# 📄 CV-Robin_Gillard
+# Robin Gillard · Cybersécurité
 
-> Easily customizable for your own online resume!
+[Consulter le CV en ligne](https://el-pabs.github.io/CV-Robin_Gillard/) · [Télécharger le PDF](Robin-Gillard-CV.pdf)
 
----
+CV et portfolio en français. Le site présente mon expérience en équipe SecOps, mon parcours à la HEH et à l’ULB, ainsi que quatre projets d’infrastructure et d’automatisation.
 
-## ✨ Features
+## Fonctionnement
 
-- 📱 **Responsive Design:** Looks great on mobile, tablet, and desktop.
-- 🎨 **Modern Aesthetic:** Clean, minimal, and professional layout.
-- ⚡ **Fast & Lightweight:** No frameworks or dependencies.
-- 📝 **Easy Customization:** Just edit HTML/CSS to update content and style.
+Ouvrir `index.html` dans un navigateur moderne suffit. Le site fonctionne sans compilation, sans bibliothèque JavaScript ni service tiers pour les polices.
 
----
+- `index.html` contient les informations du CV et les fiches des projets.
+- `style.css` définit les versions mobile, bureau, sombre et imprimée.
+- `script.js` gère la navigation, le thème, la copie de l’adresse et les fenêtres de détail.
+- `images/rg.svg` et `images/infrastructure.svg` contiennent les illustrations vectorielles.
+- `fonts/` contient Manrope et IBM Plex Mono avec leurs licences SIL Open Font License.
 
-## 🚀 Demo
+## Actualiser le PDF
 
-> **To view the CV:**  
-> Simply open `index.html` in your favorite web browser.
-
----
-
-## 🛠️ Getting Started
-
-```bash
-# 1. Clone this repository
-git clone https://github.com/El-pabs/CV-Robin_Gillard.git
-
-# 2. Move into the project directory
-cd CV-Robin_Gillard
-
-# 3. Open index.html in your browser
-```
-
----
-
-## 📁 Project Structure
-
-| File/Folder          | Description                                 |
-|----------------------|---------------------------------------------|
-| `index.html`         | Main HTML file for the CV                   |
-| `style.css`          | Stylesheet for layout and design            |
-| `script.js`          | JavaScript for interactive features         |
-| `images/`            | Image assets (profile photo, icons, etc.)   |
-| `Script online.txt`  | Script found on internet for school project |
-| `README.md`          | Project documentation (this file)           |
-
----
-
-## 🎨 Customization
-
-- **Edit Content:**  
-  Update your personal info, experience, and education in `index.html`.
-
-- **Change Styles:**  
-  Tweak colors, fonts, and layout in `style.css`.
-
-- **Update Images:**  
-  Replace images in the `images/` folder.
-
-- **Add Features:**  
-  Enhance interactivity in `script.js`.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!  
-Feel free to fork the repo, make changes, and submit a pull request.
-
----
-
-## ⚖️ License
-
-> *No license.
-
----
-
-## 📬 Contact
-
-Questions or suggestions?  
-[Open an issue](https://github.com/El-pabs/CV-Robin_Gillard/issues) or reach out via GitHub.
-
----
-
-> _“A well-crafted CV is your first step to making a great impression!”_
-
----
-
-**Tip:**  
-Want to use this as your own CV? Just swap in your information and images!
+Après modification, ouvrir la page en thème clair, fermer les fiches de projet puis imprimer en PDF au format A4, à 100 %, sans en-tête ni pied de page du navigateur. Vérifier la mise en page et les liens avant de remplacer `Robin-Gillard-CV.pdf`.
