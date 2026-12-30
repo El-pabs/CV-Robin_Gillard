@@ -284,15 +284,19 @@ h1 span,
   gap: 16px;
 }
 figure {
-  position: relative;
+  justify-self: center;
+  width: min(81%, 386px);
 }
 figure img {
-  width: 105%;
+  width: 100%;
   height: auto;
   display: block;
-  margin-left: -1%;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 12px 12px 0 var(--tint);
 }
 figcaption {
+  margin-top: 24px;
   justify-content: center;
   gap: 8px;
   color: var(--muted);
@@ -712,9 +716,8 @@ footer {
   .hero {
     grid-template-columns: 55% 45%;
   }
-  figure img {
-    width: 100%;
-    margin: 0;
+  figure {
+    width: 88%;
   }
   .job {
     grid-template-columns: 28% auto;
@@ -755,8 +758,8 @@ footer {
     flex-wrap: wrap;
   }
   figure {
-    max-width: 390px;
-    width: 89%;
+    max-width: 268px;
+    width: 72%;
     margin: auto;
   }
   figcaption.mono {
@@ -891,7 +894,7 @@ footer {
     -webkit-print-color-adjust: exact;
   }
   header,
-  figure,
+  figcaption,
   .actions,
   #contact,
   .section-title span,
@@ -910,16 +913,28 @@ footer {
     line-height: 1.37;
   }
   .hero {
-    display: block;
-    padding: 0 0 3mm;
+    display: grid;
+    grid-template-columns: 23mm 1fr;
+    gap: 5mm;
+    padding: 0 0 4mm;
+  }
+  figure {
+    grid-area: 1/1;
+    width: 100%;
+  }
+  figure img {
+    border-radius: 3mm;
+    box-shadow: none;
   }
   .intro {
     display: grid;
+    z-index: auto;
     grid-template-columns: 1fr auto;
     align-items: center;
   }
   h1 {
     grid-area: 1/1;
+    order: -1;
     font-size: 30pt;
     line-height: 1.2;
     letter-spacing: -0.06em;
