@@ -1,5 +1,22 @@
 const $ = (s) => document.querySelector(s);
 
+// La langue suit l’adresse de la page, y compris sans JavaScript.
+const french = document.documentElement.lang === "fr";
+const languageLink = $(".switch-language");
+const messages = french
+  ? {
+      light: "Activer le thème clair",
+      dark: "Activer le thème sombre",
+      copied: "Adresse copiée",
+      selected: "Adresse sélectionnée",
+    }
+  : {
+      light: "Switch to light mode",
+      dark: "Switch to dark mode",
+      copied: "Email address copied",
+      selected: "Email address selected",
+    };
+
 // Menu mobile
 const menu = $("#menu");
 const nav = $("#nav");
@@ -23,7 +40,7 @@ function theme(dark) {
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   $("#theme").setAttribute(
     "aria-label",
-    dark ? "Activer le thème clair" : "Activer le thème sombre",
+    dark ? messages.light : messages.dark,
   );
 }
 try {
@@ -58,14 +75,14 @@ $("#copy").onclick = async () => {
   const email = $(".email a");
   try {
     await navigator.clipboard.writeText(email.textContent);
-    $("#feedback").textContent = "Adresse copiée";
+    $("#feedback").textContent = messages.copied;
   } catch {
     const range = document.createRange();
     range.selectNodeContents(email);
     const selection = window.getSelection();
     selection.removeAllRanges();
     selection.addRange(range);
-    $("#feedback").textContent = "Adresse sélectionnée";
+    $("#feedback").textContent = messages.selected;
   }
   setTimeout(() => ($("#feedback").textContent = ""), 2500);
 };
@@ -77,10 +94,15 @@ function currentSection() {
     window.scrollY + innerHeight >= document.documentElement.scrollHeight - 4
       ? links.at(-1)
       : links.filter((a) => $(a.hash).getBoundingClientRect().top <= 135).at(-1);
+  // Conserver la section consultée lors du changement de langue.
+  const hash = active?.hash ?? "";
+  if (languageLink.hash !== hash) languageLink.hash = hash;
+
   for (const a of links) {
     if (a === active) a.setAttribute("aria-current", "location");
     else a.removeAttribute("aria-current");
   }
 }
 window.addEventListener("scroll", currentSection, { passive: true });
+window.addEventListener("resize", currentSection);
 currentSection();

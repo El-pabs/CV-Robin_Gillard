@@ -169,7 +169,31 @@ nav [aria-current]:after {
   background: var(--blue);
 }
 .tools {
-  gap: 18px;
+  gap: 12px;
+}
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background: var(--tint);
+  border-radius: 9px;
+  font: 500 13px/1 var(--mono);
+}
+.language-switch > * {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 34px;
+  border-radius: 6px;
+}
+.language-switch [aria-current] {
+  background: var(--paper);
+  color: var(--blue);
+  box-shadow: 0 1px 3px #12244622;
+}
+.language-switch a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .tools button,
 dialog button,
@@ -663,7 +687,7 @@ footer {
 }
 
 /* Tablettes et mobiles */
-@media (max-width: 1020px) {
+@media (max-width: 1100px) {
   .wrap {
     width: 91%;
   }
@@ -685,7 +709,7 @@ footer {
     gap: 14px;
   }
 }
-@media (max-width: 900px) {
+@media (max-width: 980px) {
   #menu {
     display: grid;
   }
@@ -813,7 +837,7 @@ footer {
     width: 16px;
   }
 }
-@media (max-width: 480px) {
+@media (max-width: 520px) {
   .brand {
     font-size: 0;
     gap: 0;
@@ -834,6 +858,18 @@ footer {
   }
 }
 @media (max-width: 385px) {
+  .tools {
+    gap: 2px;
+  }
+  .language-switch > * {
+    width: 32px;
+  }
+  .pdf {
+    padding: 0 10px;
+  }
+  .pdf .icon {
+    display: none;
+  }
   .actions {
     gap: 11px;
     font-size: 13px;

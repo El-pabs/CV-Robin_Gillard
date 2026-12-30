@@ -1,13 +1,16 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Robin Gillard | Réseaux et cybersécurité</title>
+    <title>Robin Gillard | Networking and Cybersecurity</title>
     <meta
       name="description"
-      content="Robin Gillard, diplômé en informatique à la HEH avec distinction. Réseaux et télécommunications, option sécurité. Stage SecOps en Pologne et projets d’automatisation."
+      content="Robin Gillard, IT graduate with distinction from HEH. Network security, a SecOps internship in Poland and automation projects in Python and Bash."
     />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="alternate" hreflang="fr" href="fr.html" />
+    <link rel="alternate" hreflang="x-default" href="index.html" />
     <link rel="icon" href="images/rg.svg" type="image/svg+xml" />
     <link
       rel="preload"
@@ -69,28 +72,37 @@
         <path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-4 2Q5 18 3 7q-1-4 2-4Z" />
       </symbol>
     </svg>
-    <a class="skip" href="#main">Aller au contenu</a>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Navigation principale -->
+    <!-- Main navigation -->
     <header>
       <div class="wrap bar">
-        <a aria-label="Robin Gillard, accueil" class="brand" href="#top">
+        <a aria-label="Robin Gillard, home" class="brand" href="#top">
           <img src="images/rg.svg" width="38" height="38" alt="" />
           Robin Gillard
         </a>
-        <nav id="nav" aria-label="Navigation principale">
-          <a href="#experience">Expérience</a>
-          <a href="#projets">Projets</a>
-          <a href="#competences">Compétences</a>
-          <a href="#formation">Formation</a>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="#experience">Experience</a>
+          <a href="#projets">Projects</a>
+          <a href="#competences">Skills</a>
+          <a href="#formation">Education</a>
           <a href="#contact">Contact</a>
         </nav>
         <div class="tools">
-          <button id="theme" aria-label="Changer de thème">
+          <div class="language-switch" role="group" aria-label="Language">
+            <span aria-current="page" lang="en">EN</span>
+            <a class="switch-language" href="fr.html" hreflang="fr" lang="fr" aria-label="Afficher le CV en français">FR</a>
+          </div>
+          <button id="theme" aria-label="Switch colour theme">
             <svg class="icon" aria-hidden="true"><use href="#i-moon" /></svg
             ><svg class="icon" aria-hidden="true"><use href="#i-sun" /></svg>
           </button>
-          <a class="btn pdf" href="Robin-Gillard-CV.pdf" download>
+          <a
+            class="btn pdf"
+            href="Robin-Gillard-CV-EN.pdf"
+            download="Robin-Gillard-CV-EN.pdf"
+            aria-label="Download the English CV (PDF)"
+          >
             <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
             CV
             <span>PDF</span>
@@ -103,24 +115,23 @@
       </div>
     </header>
     <main id="main">
-      <!-- Présentation -->
+      <!-- Introduction -->
       <section class="hero wrap" aria-labelledby="name">
         <div class="intro">
-          <p class="mono kicker">Bachelier en informatique</p>
+          <p class="mono kicker">Bachelor’s degree in IT</p>
           <h1 id="name">
             Robin
             <br />
             Gillard<span>.</span>
           </h1>
           <p class="lead">
-            Diplômé de la HEH avec distinction, je me suis spécialisé en
-            <strong>sécurité des réseaux</strong>.
-            J’ai interconnecté deux sites avec FortiGate. En stage en Pologne,
-            j’ai amélioré un outil d’analyse du phishing en Python.
+            I graduated with distinction from HEH, where I specialised in
+            <strong>network security</strong>. I connected two sites using FortiGate. During my internship
+            in Poland, I improved a Python tool for analysing phishing emails.
           </p>
           <div class="actions">
             <a href="#contact" class="btn primary">
-              Me contacter
+              Get in touch
               <svg class="icon" aria-hidden="true"><use href="#i-next" /></svg>
             </a>
             <a href="https://github.com/El-pabs">
@@ -133,14 +144,15 @@
             </a>
           </div>
           <div class="paper-contact">
-            robin.gillard@outlook.com · +32 476 35 42 13 · Belgique
+            robin.gillard@outlook.com · +32 476 35 42 13 · Belgium
             <br />
             <a href="https://www.linkedin.com/in/robin-gillard-0965a634b">LinkedIn ↗</a>
             ·
             <a href="https://github.com/El-pabs">github.com/El-pabs</a>
             ·
             <a href="https://el-pabs.github.io/CV-Robin_Gillard/">Portfolio ↗</a>
-            · Permis B et véhicule
+            <br />
+            Category B driving licence and own car
           </div>
         </div>
         <figure>
@@ -149,80 +161,78 @@
             width="1122"
             height="1402"
             fetchpriority="high"
-            alt="Portrait de Robin Gillard"
+            alt="Portrait of Robin Gillard"
           />
           <figcaption class="mono">
             <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
-            Belgique
+            Belgium
           </figcaption>
         </figure>
       </section>
       <div class="wrap content">
-        <!-- Expériences professionnelles -->
+        <!-- Work experience -->
         <section id="experience">
           <div class="section-title">
             <span class="mono">01 /</span>
-            <h2>Expérience</h2>
+            <h2>Experience</h2>
           </div>
           <article class="job featured">
             <div class="when">
-              <time>Fév. à mai 2026</time>
-              <small>Pologne · En anglais</small>
+              <time>Feb to May 2026</time>
+              <small>Poland · Working language: English</small>
             </div>
             <div>
-              <h3>Stagiaire en cybersécurité</h3>
+              <h3>Cybersecurity Intern</h3>
               <div class="org">
                 Dornach Poland
-                <span>· Équipe SecOps</span>
+                <span>· SecOps team</span>
               </div>
               <ul>
                 <li>
-                  Amélioration d’un script Python d’analyse du phishing pour vérifier les résultats
-                  SPF, DKIM et DMARC et enrichir les alertes via des API de renseignement sur les
-                  menaces.
+                  Enhanced a Python tool that checks SPF, DKIM and DMARC results and enriches
+                  phishing alerts with data from threat intelligence APIs.
                 </li>
                 <li>
-                  Déploiement d’une sandbox isolée pour observer les pièces jointes suspectes et
-                  extraire des indicateurs de compromission.
+                  Deployed an isolated sandbox to analyse suspicious email attachments and
+                  extract indicators of compromise.
                 </li>
                 <li>
-                  Automatisation des synthèses de rapports pour aider les analystes SOC à évaluer le
-                  risque.
+                  Automated report summaries to help SOC analysts assess risk.
                 </li>
                 <li>
-                  Correction de la synchronisation entre une plateforme XDR et Jira pour fiabiliser
-                  les priorités et la clôture automatique des tickets.
+                  Fixed synchronisation between an XDR platform and Jira so that ticket
+                  priorities and automatic closures were handled consistently.
                 </li>
-                <li>Rédaction de guides de configuration et de dépannage.</li>
+                <li>Wrote configuration guides and troubleshooting procedures.</li>
               </ul>
             </div>
           </article>
           <article class="job">
-            <div class="when"><time>2024 à 2026</time></div>
+            <div class="when"><time>2024 to 2026</time></div>
             <div>
-              <h3>Tuteur étudiant</h3>
+              <h3>Peer Tutor</h3>
               <div class="org">
                 Haute École en Hainaut
                 <span>· Mons</span>
               </div>
-              <p>Accompagnement des étudiants dans les matières du bachelier en informatique.</p>
+              <p>Tutored students across the IT bachelor’s programme.</p>
             </div>
           </article>
           <article class="job">
-            <div class="when"><time>2020 à 2026</time></div>
+            <div class="when"><time>2020 to 2026</time></div>
             <div>
-              <h3>Serveur en restauration</h3>
+              <h3>Waiter</h3>
               <div class="org">Ice Mountain, O’Boucher et La Howarderie</div>
-              <p>Accueil des clients, placement et service en salle en parallèle de mes études.</p>
+              <p>Welcomed guests, managed seating and provided table service while studying.</p>
             </div>
           </article>
         </section>
 
-        <!-- Projets et fenêtres de détail -->
+        <!-- Projects and details -->
         <section id="projets">
           <div class="section-title">
             <span class="mono">02 /</span>
-            <h2>Projets</h2>
+            <h2>Projects</h2>
           </div>
           <div class="projects">
             <article class="project">
@@ -232,34 +242,33 @@
               </div>
               <h3>
                 <a href="https://github.com/El-pabs/Linux_Server_Project" data-detail="p0">
-                  Serveur Linux sur AWS
+                  Linux Server on AWS
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </h3>
               <p>
-                Un script interactif configure un serveur de fichiers, héberge des sites et prépare
-                les sauvegardes.
+                An interactive script sets up file sharing, web hosting and backups on AWS.
               </p>
               <small>Bash · Amazon Linux · Docker</small>
               <dialog id="p0" aria-labelledby="t0">
                 <form method="dialog">
-                  <button aria-label="Fermer">
+                  <button aria-label="Close">
                     <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
                   </button>
                 </form>
-                <div class="mono">Projet 01</div>
-                <h3 id="t0">Serveur Linux sur AWS</h3>
+                <div class="mono">Project 01</div>
+                <h3 id="t0">Linux Server on AWS</h3>
                 <p>
-                  Dans le cadre de mon bachelier, j’ai regroupé la configuration de plusieurs
-                  services dans un point d’entrée unique.
+                  As part of my degree, I brought the setup of several Linux services
+                  together in a single interactive script.
                 </p>
                 <ul>
-                  <li>Stockage en RAID 1 avec LVM et partage via Samba et NFS.</li>
-                  <li>Configuration de DNS, d’Apache et des bases MariaDB.</li>
-                  <li>Sauvegardes avec rsync et systemd, supervision avec Netdata dans Docker.</li>
+                  <li>Configured RAID 1 storage with LVM and shared files over Samba and NFS.</li>
+                  <li>Set up DNS, Apache and MariaDB databases.</li>
+                  <li>Scheduled backups with rsync and systemd and deployed Netdata in Docker for monitoring.</li>
                 </ul>
                 <a href="https://github.com/El-pabs/Linux_Server_Project" class="btn primary">
-                  Voir sur GitHub
+                  View on GitHub
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </dialog>
@@ -276,30 +285,29 @@
                 </a>
               </h3>
               <p>
-                Un outil qui trie les téléchargements, demande une confirmation en cas de doute et
-                permet d’annuler les déplacements.
+                A desktop tool that sorts downloads, asks for confirmation when unsure and lets
+                you undo moves.
               </p>
               <small>Python · Tkinter · SQLite</small>
               <dialog id="p1" aria-labelledby="t1">
                 <form method="dialog">
-                  <button aria-label="Fermer">
+                  <button aria-label="Close">
                     <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
                   </button>
                 </form>
-                <div class="mono">Projet 02</div>
+                <div class="mono">Project 02</div>
                 <h3 id="t1">Automatic File Organizer</h3>
                 <p>
-                  Je voulais retrouver mes fichiers sans devoir classer chaque téléchargement à la
-                  main. Le tableau de bord me permet de reprendre la main quand une règle ne suffit
-                  pas.
+                  I wanted to find my downloads without having to sort each file by hand. The
+                  dashboard lets me review files when a rule is not enough.
                 </p>
                 <ul>
-                  <li>Détection des doublons avec SHA-256 et conservation des copies.</li>
-                  <li>Historique SQLite et contrôle du contenu avant chaque retour.</li>
-                  <li>26 tests automatisés avec fichiers fictifs et notifications simulées.</li>
+                  <li>Detects duplicates using SHA-256 and keeps both copies.</li>
+                  <li>Records moves in SQLite and verifies file contents before each undo.</li>
+                  <li>Includes 26 automated tests using sample files and simulated notifications.</li>
                 </ul>
                 <a href="https://github.com/El-pabs/Automatic-File-Organizer" class="btn primary">
-                  Voir sur GitHub
+                  View on GitHub
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </dialog>
@@ -315,34 +323,35 @@
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </h3>
-              <p>Une sauvegarde Git planifiée qui reprend les envois après une coupure réseau.</p>
+              <p>A scheduled Git backup that retries pending pushes after a network outage.</p>
               <small>Python · Git · Windows</small>
               <dialog id="p2" aria-labelledby="t2">
                 <form method="dialog">
-                  <button aria-label="Fermer">
+                  <button aria-label="Close">
                     <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
                   </button>
                 </form>
-                <div class="mono">Projet 03</div>
+                <div class="mono">Project 03</div>
                 <h3 id="t2">Automatic Git Commit &amp; Push</h3>
                 <p>
-                  J’ai remplacé une chaîne de scripts C, batch et Bash par un programme Python lancé
-                  à la demande ou depuis le Planificateur de tâches Windows.
+                  I replaced a chain of C, batch and Bash scripts with a Python program that runs
+                  on demand or through Windows Task Scheduler.
                 </p>
                 <ul>
-                  <li>Simulation locale avant activation et contrôle de la branche cible.</li>
+                  <li>Supports local dry runs and checks the target branch.</li>
                   <li>
-                    Arrêt si les historiques divergent ou si des modifications sont déjà indexées.
+                    Stops if the branches diverge or changes are already staged.
                   </li>
                   <li>
-                    Vérification du commit distant après envoi et alertes Discord facultatives.
+                    Verifies the remote commit after each push and supports optional Discord
+                    alerts.
                   </li>
                 </ul>
                 <a
                   href="https://github.com/El-pabs/Automatic-git-commit-and-push"
                   class="btn primary"
                 >
-                  Voir sur GitHub
+                  View on GitHub
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </dialog>
@@ -357,36 +366,36 @@
                   href="https://github.com/El-pabs/Notion-Change-Discord-Notifier"
                   data-detail="p3"
                 >
-                  Notion vers Discord
+                  Notion to Discord
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </h3>
               <p>
-                Un résumé des ajouts et suppressions dans une base Notion, directement dans Discord.
+                A Discord summary of entries added to or removed from a Notion database.
               </p>
               <small>JavaScript · Node.js · GitHub Actions</small>
               <dialog id="p3" aria-labelledby="t3">
                 <form method="dialog">
-                  <button aria-label="Fermer">
+                  <button aria-label="Close">
                     <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
                   </button>
                 </form>
-                <div class="mono">Projet 04</div>
-                <h3 id="t3">Notion vers Discord</h3>
+                <div class="mono">Project 04</div>
+                <h3 id="t3">Notion to Discord</h3>
                 <p>
-                  Pour suivre les changements d’une base partagée, j’ai automatisé la comparaison
-                  entre deux versions successives.
+                  I automated the comparison of successive versions of a shared Notion database
+                  so everyone could follow changes.
                 </p>
                 <ul>
-                  <li>Lecture de la base via l’API Notion et comparaison avec l’état précédent.</li>
-                  <li>Envoi des différences par webhook Discord avec leur contexte.</li>
-                  <li>Exécution locale avec Node.js ou planifiée avec GitHub Actions.</li>
+                  <li>Reads the database through the Notion API and compares it with the previous snapshot.</li>
+                  <li>Posts the changes and their context to Discord through a webhook.</li>
+                  <li>Runs locally with Node.js or on a schedule with GitHub Actions.</li>
                 </ul>
                 <a
                   href="https://github.com/El-pabs/Notion-Change-Discord-Notifier"
                   class="btn primary"
                 >
-                  Voir sur GitHub
+                  View on GitHub
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </dialog>
@@ -394,73 +403,71 @@
           </div>
         </section>
 
-        <!-- Compétences techniques -->
+        <!-- Technical skills -->
         <section id="competences">
           <div class="section-title">
             <span class="mono">03 /</span>
-            <h2>Compétences</h2>
+            <h2>Skills</h2>
           </div>
           <div class="skills">
             <div>
               <svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg>
-              <h3>Cybersécurité</h3>
+              <h3>Cybersecurity</h3>
               <p>
-                Analyse du phishing, sandboxing, analyse de journaux, XDR, Jira, sécurité des
-                e-mails
+                Phishing analysis, sandboxing, log analysis, XDR, Jira, email security
               </p>
             </div>
             <div>
               <svg class="icon" aria-hidden="true"><use href="#i-code" /></svg>
-              <h3>Automatisation</h3>
-              <p>Python, PowerShell, API REST, SQL, Git, GitHub Actions</p>
+              <h3>Automation</h3>
+              <p>Python, PowerShell, REST APIs, SQL, Git, GitHub Actions</p>
             </div>
             <div>
               <svg class="icon" aria-hidden="true"><use href="#i-link" /></svg>
-              <h3>Sécurité réseau</h3>
-              <p>Pare-feu FortiGate, routage et commutation Cisco, TCP/IP</p>
+              <h3>Network security</h3>
+              <p>FortiGate firewalls, Cisco routing and switching, TCP/IP</p>
             </div>
             <div>
               <svg class="icon" aria-hidden="true"><use href="#i-network" /></svg>
-              <h3>Systèmes et cloud</h3>
+              <h3>Systems and cloud</h3>
               <p>Linux, Windows Server, Docker, KVM/QEMU, AWS</p>
             </div>
           </div>
         </section>
 
-        <!-- Études, badges et langues -->
+        <!-- Education, badges and languages -->
         <section id="formation">
           <div class="section-title">
             <span class="mono">04 /</span>
-            <h2>Formation</h2>
+            <h2>Education</h2>
           </div>
           <article class="job">
-            <div class="when"><time>2023 à 2026</time></div>
+            <div class="when"><time>2023 to 2026</time></div>
             <div>
               <h3>
-                Bachelier en informatique
-                <span class="badge">Distinction</span>
+                Bachelor’s degree in IT
+                <span class="badge">With distinction</span>
               </h3>
               <div class="org">Haute École en Hainaut</div>
               <p>
-                Orientation réseaux et télécommunications, option sécurité. Interconnexion de deux
-                sites avec FortiGate et configuration des mécanismes de sécurité sur les
-                commutateurs et les routeurs.
+                Networks and telecommunications, specialising in security. Connected two sites
+                securely with FortiGate and configured security controls on switches and routers.
               </p>
             </div>
           </article>
           <article class="job">
-            <div class="when"><time>Fév. 2025</time></div>
+            <div class="when"><time>Feb 2025</time></div>
             <div>
               <h3>ETH Oxford</h3>
-              <p>Participation à un hackathon consacré à la blockchain.</p>
+              <p>Took part in a blockchain hackathon.</p>
             </div>
           </article>
           <div class="more" id="badges">
             <div class="credentials">
               <div class="credential-heading">
-                <h3>Badges de formation</h3>
+                <h3>Training badges</h3>
                 <a href="https://www.credly.com/users/robin-gilllard/badges/credly">
-                  Profil Credly
+                  Credly profile
                   <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                 </a>
               </div>
@@ -473,7 +480,7 @@
                   <span class="issuer">Cisco · CCNA 1</span>
                   <span class="course">Introduction to Networks</span>
                   <span class="issued">
-                    Déc. 2024
+                    Dec 2024
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                   </span>
                 </a>
@@ -485,7 +492,7 @@
                   <span class="issuer">Cisco · CCNA 2</span>
                   <span class="course">Switching, Routing, and Wireless Essentials</span>
                   <span class="issued">
-                    Janv. 2026
+                    Jan 2026
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                   </span>
                 </a>
@@ -497,7 +504,7 @@
                   <span class="issuer">Cisco · CCNA 3</span>
                   <span class="course">Enterprise Networking, Security, and Automation</span>
                   <span class="issued">
-                    Janv. 2026
+                    Jan 2026
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                   </span>
                 </a>
@@ -509,7 +516,7 @@
                   <span class="issuer">Cisco</span>
                   <span class="course">Introduction to IoT</span>
                   <span class="issued">
-                    Févr. 2025
+                    Feb 2025
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                   </span>
                 </a>
@@ -521,23 +528,23 @@
                   <span class="issuer">AWS Academy</span>
                   <span class="course">Cloud Web Application Builder</span>
                   <span class="issued">
-                    Nov. 2025
+                    Nov 2025
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
                   </span>
                 </a>
               </div>
             </div>
             <div class="languages">
-              <h3>Langues</h3>
-              <p>Français · Langue maternelle</p>
-              <p>Anglais · C1</p>
-              <p>Néerlandais · A2 à B1</p>
+              <h3>Languages</h3>
+              <p>French · Native</p>
+              <p>English · C1</p>
+              <p>Dutch · A2 to B1</p>
             </div>
           </div>
         </section>
       </div>
 
-      <!-- Coordonnées -->
+      <!-- Contact details -->
       <section id="contact">
         <div class="wrap">
           <div class="section-title">
@@ -546,7 +553,7 @@
           </div>
           <div class="email">
             <a href="mailto:robin.gillard@outlook.com">robin.gillard@outlook.com</a>
-            <button id="copy" aria-label="Copier l’adresse e-mail">
+            <button id="copy" aria-label="Copy email address">
               <svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg>
             </button>
             <span id="feedback" aria-live="polite"></span>
@@ -565,11 +572,11 @@
               <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </div>
-          <p>Belgique · Permis B et véhicule</p>
+          <p>Belgium · Category B driving licence and own car</p>
           <footer>
             © Robin Gillard
             <a href="#top">
-              Haut de page
+              Back to top
               <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
             </a>
           </footer>
